@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Sricharan Kristem — Portfolio</title>
+<meta name="description" content="Cybersecurity student at Purdue University. Frontend developer at Boiler Blockchain and undergraduate researcher.">
+<style>
+  :root {
+    --ink: #111111;
+    --muted: #5c5c5c;
+    --line: #e4e4e4;
+    --bg: #ffffff;
+    --soft: #f6f6f4;
+    --accent: #111111;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: Georgia, "Charter", "Bitstream Charter", "Times New Roman", serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  a { color: var(--ink); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  nav .name { font-weight: 700; text-decoration: none; font-size: 16px; }
+  nav ul { list-style: none; display: flex; gap: 22px; }
+  nav ul a { text-decoration: none; color: var(--muted); font-size: 14px; }
+  nav ul a:hover { color: var(--ink); }
+
+  /* Hero */
+  header.hero { padding: 88px 0 64px; border-bottom: 1px solid var(--line); }
+  .hero h1 { font-size: 44px; line-height: 1.15; letter-spacing: -0.5px; margin-bottom: 14px; }
+  .hero .role { font-size: 15px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 26px; }
+  .hero p.lead { font-size: 20px; max-width: 640px; margin-bottom: 30px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border: 1px solid var(--ink);
+    text-decoration: none; font-size: 14px; border-radius: 4px;
+  }
+  .btn.dark { background: var(--ink); color: #fff; }
+  .btn:hover { opacity: 0.85; }
+
+  /* Sections */
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  section h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 2px;
+    color: var(--muted); margin-bottom: 28px;
+  }
+
+  /* Projects */
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card {
+    border: 1px solid var(--line); border-radius: 6px; padding: 24px;
+    display: flex; flex-direction: column; background: var(--bg);
+  }
+  .card h3 { font-size: 21px; margin-bottom: 6px; }
+  .card .tags { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+  .card p { font-size: 15.5px; margin-bottom: 18px; flex: 1; }
+  .card .links { display: flex; gap: 16px; font-size: 13.5px; }
+  .card .links a { text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 1px; }
+  .badge {
+    display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 20px;
+    background: var(--soft); border: 1px solid var(--line); margin-left: 8px; vertical-align: middle;
+  }
+
+  /* Experience */
+  .item { display: grid; grid-template-columns: 170px 1fr; gap: 24px; padding: 20px 0; border-top: 1px solid var(--line); }
+  .item:first-of-type { border-top: none; padding-top: 0; }
+  .item .when { font-size: 13.5px; color: var(--muted); padding-top: 4px; }
+  .item h3 { font-size: 19px; }
+  .item .org { font-style: italic; color: var(--muted); margin-bottom: 8px; }
+  .item ul { padding-left: 18px; font-size: 15.5px; }
+  .item li { margin-bottom: 4px; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 170px 1fr; gap: 14px 24px; font-size: 15.5px; }
+  .skills dt { font-size: 13.5px; color: var(--muted); padding-top: 2px; }
+
+  /* Contact */
+  .contact p { font-size: 19px; margin-bottom: 20px; max-width: 600px; }
+  footer { padding: 32px 0 48px; font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 720px) {
+    nav ul { display: none; }
+    .hero h1 { font-size: 34px; }
+    .hero p.lead { font-size: 18px; }
+    .projects { grid-template-columns: 1fr; }
+    .item, .skills { grid-template-columns: 1fr; gap: 6px; }
+    .item .when { padding-top: 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="sans">
+  <div class="wrap">
+    <a class="name" href="#top">Sai Sricharan Kristem</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="role sans">Cybersecurity · Purdue University</div>
+    <h1>Hi, I'm Charan.<br>I build things and learn how they break.</h1>
+    <p class="lead">I'm a Cybersecurity student at Purdue, a frontend developer on Boiler Blockchain's dev team, and an undergraduate researcher with VITAL.</p>
+    <div class="buttons sans">
+      <a class="btn dark" href="#projects">See my work</a>
+      <a class="btn" href="https://github.com/Charan1234567899" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/charankristem" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="projects">
+  <div class="wrap">
+    <h2 class="sans">Projects</h2>
+    <div class="projects">
+
+      <div class="card">
+        <h3>Creator Support <span class="badge sans">Live</span></h3>
+        <div class="tags sans">Next.js · React · TypeScript · Tailwind CSS</div>
+        <p>A platform where fans pay creators small amounts in USDC to unlock individual photos, articles and designs. I built the frontend for Boiler Blockchain: wallet connection, pay-to-unlock checkout, purchase history, creator profiles and search.</p>
+        <div class="links sans">
+          <a href="https://creatorsupport-app.vercel.app" target="_blank" rel="noopener">Live site</a>
+          <a href="https://github.com/Charan1234567899/creatorsupport" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Instrument Rental <span class="badge sans">Live</span></h3>
+        <div class="tags sans">Python · Vercel</div>
+        <p>A free instrument library plus peer-to-peer rentals. Price limits stop owners from overcharging, and each rental fee is split between the owner, repairs and site costs. Built and deployed on my own.</p>
+        <div class="links sans">
+          <a href="https://instrument-ruby.vercel.app" target="_blank" rel="noopener">Live site</a>
+          <a href="https://github.com/Charan1234567899/Instrument_Rental" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Reward Lending Pool</h3>
+        <div class="tags sans">Solidity · Hardhat · JavaScript</div>
+        <p>A team project testing whether people keep money in a crypto lending pool after bonus rewards stop. I wrote the smart contracts: deposits, withdrawals and streamed rewards, with tests for edge cases and reentrancy attacks. Test networks only.</p>
+        <div class="links sans">
+          <a href="https://github.com/Charan1234567899/reward-lending-pool" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Media Review Log</h3>
+        <div class="tags sans">Java · Swing · Git</div>
+        <p>A Java desktop app for logging movie and show reviews, built with a teammate for Purdue CNIT 255. It uses an MVC structure with switchable in-memory and file storage, input validation and a full test program.</p>
+        <div class="links sans">
+          <a href="https://github.com/Charan1234567899/MediaReview" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="sans">Experience</h2>
+
+    <div class="item">
+      <div class="when sans">Oct 2026 – Present</div>
+      <div>
+        <h3>Frontend Developer</h3>
+        <div class="org">Boiler Blockchain, Purdue University</div>
+        <ul>
+          <li>Building the frontend for Creator Support, a USDC pay-per-piece platform for creators.</li>
+          <li>Kept wallet and payment logic in one module so the backend team can plug in Circle, USDC and Supabase.</li>
+          <li>Deploy to Vercel and collaborate in a shared GitHub repo with a 5-person team.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when sans">2026 – Present</div>
+      <div>
+        <h3>Undergraduate Researcher</h3>
+        <div class="org">VITAL, Purdue University</div>
+        <ul>
+          <li>Working on a 4-person scoping review comparing the reliability and safety of traditional and leadless pacemakers.</li>
+          <li>Helped screen 3,900+ articles in Covidence and reviewed 150 full-text studies.</li>
+          <li>Reached out to Purdue faculty in implantable devices, dependable computing and IoT for feedback.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when sans">2026</div>
+      <div>
+        <h3>Incident Response Team Member</h3>
+        <div class="org">2026 IT Challenge: Cybersecurity &amp; Cloud Technologies</div>
+        <ul>
+          <li>Investigated a simulated breach of a health insurer's provider portal.</li>
+          <li>Searched logs in CrowdStrike Falcon LogScale to work out what happened, when, and what was affected.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="when sans">Summer 2022</div>
+      <div>
+        <h3>IT Support Volunteer</h3>
+        <div class="org">Community Tech Help Program</div>
+        <ul>
+          <li>Helped community members fix computer problems, set up passwords and create documents.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="sans">Skills</h2>
+    <dl class="skills">
+      <dt class="sans">Languages</dt><dd>Java, Python, TypeScript, JavaScript, Solidity, HTML, CSS</dd>
+      <dt class="sans">Frameworks</dt><dd>React, Next.js, Tailwind CSS, Swing</dd>
+      <dt class="sans">Tools</dt><dd>Git, GitHub, Vercel, Hardhat, CrowdStrike Falcon LogScale, Covidence</dd>
+      <dt class="sans">Education</dt><dd>B.S. Cybersecurity, Purdue University (expected 2029)</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="sans">Contact</h2>
+    <p>I'm looking for internships in cybersecurity and software development. The best way to reach me is email.</p>
+    <div class="buttons sans">
+      <a class="btn dark" href="mailto:skristem@purdue.edu">skristem@purdue.edu</a>
+      <a class="btn" href="https://www.linkedin.com/in/charankristem" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Charan1234567899" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="sans">
+  <div class="wrap">© 2026 Sai Sricharan Kristem · West Lafayette, IN</div>
+</footer>
+
+</body>
+</html>
